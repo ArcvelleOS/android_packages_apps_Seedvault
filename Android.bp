@@ -4,7 +4,7 @@
 //
 
 android_app {
-    name: "Seedvault",
+    name: "ArcvelleSeedvault",
     srcs: [
         "app/src/main/java/**/*.kt",
         "app/src/main/java/**/*.java",
@@ -62,6 +62,7 @@ android_app {
     certificate: "platform",
     privileged: true,
     required: [
+        "ArcvelleSeedvaultOverlay",
         "LocalContactsBackup",
         "com.stevesoltys.backup_allowlist",
         "com.stevesoltys.backup_default-permissions",
