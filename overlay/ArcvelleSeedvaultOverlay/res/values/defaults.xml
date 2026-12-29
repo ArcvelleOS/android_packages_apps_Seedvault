@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 <resources>
-    <string name="def_backup_transport" translatable="false">com.stevesoltys.seedvault.transport.ConfigurableBackupTransport</string>
+    <!-- Keep Android's initial state until setup or the user chooses a backup provider. -->
+    <bool name="def_backup_enabled">false</bool>
+    <string name="def_backup_transport" translatable="false">com.android.localtransport/.LocalTransport</string>
 </resources>
